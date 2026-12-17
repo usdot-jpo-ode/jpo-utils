@@ -13,6 +13,10 @@ services:
         limits:
           cpus: '1'
           memory: 4G
+    ulimits:
+      nofile:
+        soft: 64000
+        hard: 64000
     ports:
       - "27017:27017"
     environment:
